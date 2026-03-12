@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pedagogía Deportiva</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Segoe UI, Arial;
+background:#020c2b;
+color:white;
+text-align:center;
+}
+
+/* PORTADA */
+
+#inicio{
+padding-bottom:40px;
+}
+
+.hero{
+padding:70px 20px;
+background:linear-gradient(180deg,#020c2b,#05134a);
+}
+
+.hero h1{
+font-size:60px;
+color:#7fb3ff;
+}
+
+/* BOTONES */
+
+.buttons{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:12px;
+background:#e5e7eb;
+padding:20px;
+}
+
+.author-btn{
+background:#4f7df3;
+border:none;
+padding:12px 18px;
+border-radius:25px;
+color:white;
+cursor:pointer;
+font-weight:500;
+}
+
+.author-btn:hover{
+background:#2f5fe0;
+}
+
+/* INTRODUCCION */
+
+.intro{
+max-width:900px;
+margin:40px auto;
+background:white;
+color:#111;
+padding:30px;
+border-radius:12px;
+}
+
+/* UNIVERSIDAD */
+
+.university{
+padding:40px;
+background:#030f3f;
+}
+
+.university h2{
+background:#4f7df3;
+display:inline-block;
+padding:15px 30px;
+border-radius:30px;
+}
+
+/* INFO */
+
+.info{
+display:flex;
+justify-content:center;
+gap:80px;
+flex-wrap:wrap;
+padding:40px;
+background:linear-gradient(90deg,#4f7df3,#b77bff);
+}
+
+/* PAGINAS AUTORES */
+
+.author-page{
+display:none;
+padding:60px 20px;
+}
+
+.author-card{
+background:white;
+color:#111;
+max-width:800px;
+margin:auto;
+padding:40px;
+border-radius:12px;
+}
+
+.back-btn{
+margin-top:30px;
+padding:12px 20px;
+border:none;
+border-radius:20px;
+background:#4f7df3;
+color:white;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- PORTADA -->
+
+<div id="inicio">
+
+<div class="hero">
+<h3>Presentamos</h3>
+<h1>Pedagogía Deportiva</h1>
+</div>
+
+<div class="buttons">
+
+<button class="author-btn" onclick="showAuthor('parlebas')">Pierre Parlebas</button>
+<button class="author-btn" onclick="showAuthor('lapierre')">André Lapierre</button>
+<button class="author-btn" onclick="showAuthor('sergio')">Manuel Sergio</button>
+<button class="author-btn" onclick="showAuthor('bruner')">Jerome Bruner</button>
+<button class="author-btn" onclick="showAuthor('piaget')">Jean Piaget</button>
+<button class="author-btn" onclick="showAuthor('aucouturier')">Bernard Aucouturier</button>
+<button class="author-btn" onclick="showAuthor('vygotsky')">Lev Vygotsky</button>
+<button class="author-btn" onclick="showAuthor('wallon')">Henri Wallon</button>
+<button class="author-btn" onclick="showAuthor('leboulch')">Jean Le Boulch</button>
+
+</div>
+
+<div class="intro">
+<h2>Introducción</h2>
+
+<p>
+Descubre las teorías pioneras de nueve grandes autores en desarrollo, psicomotricidad y pedagogía —Pierre Parlebas, André Lapierre, Manuel Sergio, Jerome Bruner, Jean Piaget, Bernard Aucouturier, Lev Vygotsky, Henri Wallon y Jean Le Boulch— adaptadas a cualquier grupo poblacional. En esta página encontrarás descripciones claras de cada teoría y métodos de enseñanza prácticos.
+</p>
+
+</div>
+
+<div class="university">
+<h2>Universidad de Ciencias Aplicadas y Ambientales U.D.C.A</h2>
+</div>
+
+<div class="info">
+
+<div>
+<h3>Integrantes</h3>
+<p>Andrés Pineda<br>Jerónimo Avella</p>
+</div>
+
+<div>
+<h3>Programa</h3>
+<p>Ciencias del Deporte</p>
+</div>
+
+<div>
+<h3>Docente</h3>
+<p>Milton Javier Betancourt Jiménez</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- AUTORES -->
+
+<div id="parlebas" class="author-page">
+<div class="author-card">
+<h1>Pierre Parlebas</h1>
+<p>
+Transformó la educación física al verla como una pedagogía de las conductas motrices; estudió el juego y el deporte como formas de comunicación y aprendizaje.
+</p>
+<button class="back-btn" onclick="goHome()">Volver al inicio</button>
+</div>
+</div>
+
+<div id="lapierre" class="author-page">
+<div class="author-card">
+<h1>André Lapierre</h1>
+<p>
+Creó la psicomotricidad relacional; utilizó el juego, el cuerpo y el vínculo afectivo como medios educativos y terapéuticos.
+</p>
+<button class="back-btn" onclick="goHome()">Volver al inicio</button>
+</div>
+</div>
+
+<div id="sergio" class="author-page">
+<div class="author-card">
+<h1>Manuel Sergio</h1>
+<p>
+Defendió una visión humanista del deporte integrando cuerpo, mente, emociones y sociedad.
+</p>
+<button class="back-btn" onclick="goHome()">Volver al inicio</button>
+</div>
+</div>
+
+<div id="bruner" class="author-page">
+<div class="author-card">
+<h1>Jerome Bruner</h1>
+<p>
+Propuso que aprender es construir significados mediante el andamiaje y diferentes modos de representación.
+</p>
+<button class="back-btn" onclick="goHome()">Volver al inicio</button>
+</div>
+</div>
+
+<div id="piaget" class="author-page">
+<div class="author-card">
+<h1>Jean Piaget</h1>
+<p>
+Explicó las etapas del desarrollo cognitivo y cómo el conocimiento se construye interactuando con el entorno.
+</p>
+<button class="back-btn" onclick="goHome()">Volver al inicio</button>
+</div>
+</div>
+
+<div id="aucouturier" class="author-page">
+<div class="author-card">
+<h1>Bernard Aucouturier</h1>
+<p>
+Desarrolló una psicomotricidad centrada en el juego espontáneo y la expresión corporal.
+</p>
+<button class="back-btn" onclick="goHome()">Volver al inicio</button>
+</div>
+</div>
+
+<div id="vygotsky" class="author-page">
+<div class="author-card">
+<h1>Lev Vygotsky</h1>
+<p>
+Destacó la importancia de la interacción social y la zona de desarrollo próximo.
+</p>
+<button class="back-btn" onclick="goHome()">Volver al inicio</button>
+</div>
+</div>
+
+<div id="wallon" class="author-page">
+<div class="author-card">
+<h1>Henri Wallon</h1>
+<p>
+Integró emoción, movimiento y pensamiento en una teoría global del desarrollo humano.
+</p>
+<button class="back-btn" onclick="goHome()">Volver al inicio</button>
+</div>
+</div>
+
+<div id="leboulch" class="author-page">
+<div class="author-card">
+<h1>Jean Le Boulch</h1>
+<p>
+Propuso la psicocinética utilizando el movimiento para desarrollar a la persona.
+</p>
+<button class="back-btn" onclick="goHome()">Volver al inicio</button>
+</div>
+</div>
+
+<script>
+
+function showAuthor(author){
+
+document.getElementById("inicio").style.display="none";
+
+let pages=document.querySelectorAll(".author-page");
+pages.forEach(p=>p.style.display="none");
+
+document.getElementById(author).style.display="block";
+
+}
+
+function goHome(){
+
+let pages=document.querySelectorAll(".author-page");
+pages.forEach(p=>p.style.display="none");
+
+document.getElementById("inicio").style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
